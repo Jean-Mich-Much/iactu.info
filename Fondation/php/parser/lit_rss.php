@@ -249,7 +249,7 @@ CURLOPT_SSL_VERIFYPEER=>false,
 CURLOPT_SSL_VERIFYHOST=>0,
 CURLOPT_COOKIEFILE=>'',
 CURLOPT_COOKIEJAR=>'',
-CURLOPT_MAXFILESIZE=>3000000
+CURLOPT_MAXFILESIZE=>8000000
 ]);
 
 $d=curl_exec($ch);
@@ -263,7 +263,7 @@ if($code>=400){$rss_last_error='Erreur HTTP '.$code;$d=false;}
 }
 curl_close($ch);
 if(!$d)return null;
-if(strlen($d)>3000000){$rss_last_error='Flux trop volumineux (>3 Mo)';return null;}
+if(strlen($d)>8000000){$rss_last_error='Flux trop volumineux (>3 Mo)';return null;}
 if($d===''){ $rss_last_error='Flux vide';return null;}
 return fix_utf8($d);
 }
