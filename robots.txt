@@ -7,5 +7,8 @@ Allow: /Page_Apple.php
 Allow: /Page_jeux.php
 Allow: /Page_sciences.php
 Allow: /Page_actualités.php
+Allow: /download/
+Allow: /download/guardian_fr.php
+Allow: /download/guardian_en.php
 
 Sitemap: https://iactu.info/sitemap.xml

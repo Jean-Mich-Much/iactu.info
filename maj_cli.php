@@ -58,7 +58,6 @@ $jobs[]=['parse',['Vonguru','vonguru','Tech. Autres sites','tecautres','https://
 /* 1.3 Tech. English */
 $jobs[]=['parse',['Hothardware','hothardw','Tech. English','tecenglish','https://hothardware.com/rss/news',5,$max]];
 $jobs[]=['parse',['Igor','igor','Tech. English','tecenglish','https://www.igorslab.de/en/feed/',5,$max]];
-$jobs[]=['parse',['Pc perspective','pcperspe','Tech. English','tecenglish','https://pcper.com/feed/',5,$max]];
 $jobs[]=['parse',['Techpowerup','techpowe','Tech. English','tecenglish','https://www.techpowerup.com/rss/reviews',5,$max]];
 $jobs[]=['parse',['Uploadvr','uploadvr','Tech. English','tecenglish','https://www.uploadvr.com/rss/',5,$max]];
 
@@ -69,7 +68,6 @@ $jobs[]=['parse',['Macbidouille','macbidou','Apple','apple','https://macbidouill
 $jobs[]=['parse',['Macg.co','macgco','Apple','apple','https://megaflux.macg.co/',5,$max]];
 
 /* 2.2 Apple autres */
-$jobs[]=['parse',['Competence mac','competen','Apple autres','appleautres','https://www.competencemac.com/xml/syndication.rss',5,$max]];
 $jobs[]=['parse',['Cuk','cuk','Apple autres','appleautres','https://leblogducuk.ch/feed/',5,$max]];
 $jobs[]=['parse',['Iphoneaddict','iphonead','Apple autres','appleautres','http://feeds.feedburner.com/Iphoneaddictfr',5,$max]];
 
@@ -88,7 +86,6 @@ $jobs[]=['parse',['Nofrag','nofrag','Jeux','jeux','https://feeds.feedburner.com/
 /* 3.2 Jeux autres */
 $jobs[]=['parse',['Gameblog','gameblog','Jeux autres','jeuxautres','https://www.gameblog.fr/rssmap/rss_all.xml',5,$max]];
 $jobs[]=['parse',['Insert coin','insertco','Jeux autres','jeuxautres','https://www.insert-coin.fr/feed/',5,$max]];
-$jobs[]=['parse',['Jeuxactu','jeuxactu','Jeux autres','jeuxautres','https://www.jeuxactu.com/rss/ja.rss',5,$max]];
 $jobs[]=['parse',['Jeuxonline','jeuxonli','Jeux autres','jeuxautres','https://www.jeuxonline.info/rss/actualites/rss.xml',5,$max]];
 $jobs[]=['parse',['Playerone','playeron','Jeux autres','jeuxautres','https://playerone.tv/feed/',5,$max]];
 $jobs[]=['parse',['Puissance nintendo','puissanc','Jeux autres','jeuxautres','http://feeds.feedburner.com/pn-majs',5,$max]];
@@ -107,8 +104,7 @@ $jobs[]=['parse',['Ubuntu','ubuntu','Linux','linux','https://www.omgubuntu.co.uk
 
 /* 5.1 Realite virtuelle */
 $jobs[]=['parse',['Le monde vr','lemondev','Realite virtuelle','vr','https://www.lemonde.fr/realite-virtuelle/rss_full.xml',5,$max]];
-$jobs[]=['parse',['Realitevirtuelle','realitev','Realite virtuelle','vr','https://realitevirtuelle.com/feed/',5,$max]];
-$jobs[]=['parse',['Stylistme','stylistm','Realite virtuelle','vr','https://stylistme.com/feed',5,$max]];
+$jobs[]=['parse',['Stylistme','stylistme','Realite virtuelle','vr','https://stylistme.com/feed',5,$max]];
 
 /* 6.1 Infos france */
 $jobs[]=['parse',['France 24 france','france24','Infos france','infosfr','https://www.france24.com/fr/france/rss',5,$max]];
@@ -119,12 +115,10 @@ $jobs[]=['parse',['Le monde eco france','lemondee','Infos france','infosfr','htt
 $jobs[]=['parse',['Bfm','bfm','Infos monde','infosmonde','https://www.bfmtv.com/rss/international/',5,$max]];
 $jobs[]=['parse',['Courrier inter.','courrier','Infos monde','infosmonde','https://www.courrierinternational.com/feed/rubrique/geopolitique/rss.xml',5,$max]];
 $jobs[]=['parse',['France 24 afrique','fr24afri','Infos monde','infosmonde','https://www.france24.com/fr/afrique/rss',5,$max]];
-$jobs[]=['parse',['France 24 ameriques','fr24amer','Infos monde','infosmonde','https://www.france24.com/fr/am%C3%A9riques/rss',5,$max]];
 $jobs[]=['parse',['France 24 asie','fr24asie','Infos monde','infosmonde','https://www.france24.com/fr/asie-pacifique/rss',5,$max]];
 $jobs[]=['parse',['France 24 moyen-orient','fr24moy','Infos monde','infosmonde','https://www.france24.com/fr/moyen-orient/rss',5,$max]];
 $jobs[]=['parse',['Journal de montreal','journald','Infos monde','infosmonde','https://www.journaldemontreal.com/monde/rss.xml',5,$max]];
 $jobs[]=['parse',['L&#39;express','lexpress','Infos monde','infosmonde','https://www.lexpress.fr/arc/outboundfeeds/rss/monde.xml',5,$max]];
-$jobs[]=['parse',['Le figaro monde','lefigaro','Infos monde','infosmonde','https://www.lefigaro.fr/rss/figaro_international.xml',5,$max]];
 $jobs[]=['parse',['Le monde international','lemondei','Infos monde','infosmonde','https://www.lemonde.fr/international/rss_full.xml',5,$max]];
 $jobs[]=['parse',['Rfi europe','rfieurop','Infos monde','infosmonde','https://feeds.feedburner.com/rfi/europe',5,$max]];
 $jobs[]=['parse',['Sud ouest international','sudouest','Infos monde','infosmonde','https://www.sudouest.fr/international/rss.xml',5,$max]];
@@ -160,15 +154,12 @@ $jobs[]=['parse',['L\'equipe','lequipe','Sports','sports','https://dwh.lequipe.f
 $jobs[]=['parse',['Le figaro sport','lefigars','Sports','sports','https://www.lefigaro.fr/rss/figaro_sport.xml',5,$max]];
 $jobs[]=['parse',['Le monde sport','lemondsp','Sports','sports','https://www.lemonde.fr/sport/rss_full.xml',5,$max]];
 $jobs[]=['parse',['Maxifoot','maxifoot','Sports','sports','http://rss.maxifoot.com/football-general.xml',5,$max]];
-$jobs[]=['parse',['Top mercato','topmerca','Sports','sports','https://www.topmercato.com/rss.php',5,$max]];
 
 /* 6.9 Infos english */
 $jobs[]=['parse',['Financial times','financia','Infos english','infosenglish','https://www.ft.com/rss/home/uk',5,$max]];
 $jobs[]=['parse',['Foxnews','foxnews','Infos english','infosenglish','https://moxie.foxnews.com/feedburner/latest.xml',5,$max]];
-$jobs[]=['parse',['National post','nationap','Infos english','infosenglish','https://nationalpost.com/feed',5,$max]];
 $jobs[]=['parse',['New york post','nypost','Infos english','infosenglish','https://nypost.com/feed/',5,$max]];
 $jobs[]=['parse',['Nyt','nyt','Infos english','infosenglish','https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml',5,$max]];
-$jobs[]=['parse',['The guardian','guardian','Infos english','infosenglish','https://www.theguardian.com/international/rss',5,$max]];
 $jobs[]=['parse',['The independent','independ','Infos english','infosenglish','http://www.independent.co.uk/rss',5,$max]];
 
 shuffle($jobs);
