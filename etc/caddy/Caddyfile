@@ -57,7 +57,7 @@ iactu.info {
 	header @json Cache-Control "public, max-age=31536000, must-revalidate, stale-while-revalidate"
 
 	@txt path *.txt
-	header @txt Cache-Control "public, max-age=31536000, immutable, stale-while-revalidate"
+	header @txt Cache-Control "public, max-age=900, immutable, stale-while-revalidate"
 
 	@xml path *.xml
 	header @xml Cache-Control "public, max-age=60, immutable, stale-while-revalidate"
