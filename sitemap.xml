@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://sitemaps.org">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 
   <url>
     <loc>https://iactu.info</loc>
@@ -7,47 +7,47 @@
   </url>
 
   <url>
-    <loc>https://iactu.infoPage_technologie.php</loc>
+    <loc>https://iactu.info/Page_technologie.php</loc>
     <lastmod>2026-11-30</lastmod>
   </url>
 
   <url>
-    <loc>https://iactu.infoPage_Apple.php</loc>
+    <loc>https://iactu.info/Page_Apple.php</loc>
     <lastmod>2026-11-30</lastmod>
   </url>
 
   <url>
-    <loc>https://iactu.infoPage_jeux.php</loc>
+    <loc>https://iactu.info/Page_jeux.php</loc>
     <lastmod>2026-11-30</lastmod>
   </url>
 
   <url>
-    <loc>https://iactu.infoPage_sciences.php</loc>
+    <loc>https://iactu.info/Page_sciences.php</loc>
     <lastmod>2026-11-30</lastmod>
   </url>
 
   <url>
-    <loc>https://iactu.infoPage_actualit%C3%A9s.php</loc>
+    <loc>https://iactu.info/Page_actualit%C3%A9s.php</loc>
     <lastmod>2026-11-30</lastmod>
   </url>
 
   <url>
-    <loc>https://iactu.infoPage_tv.php</loc>
+    <loc>https://iactu.info/Page_tv.php</loc>
     <lastmod>2026-11-30</lastmod>
   </url>
 
   <url>
-    <loc>https://iactu.infodownload/</loc>
+    <loc>https://iactu.info/download/</loc>
     <lastmod>2026-11-25</lastmod>
   </url>
 
   <url>
-    <loc>https://iactu.infodownload/guardian_fr.php</loc>
+    <loc>https://iactu.info/download/guardian_fr.php</loc>
     <lastmod>2026-11-26</lastmod>
   </url>
 
   <url>
-    <loc>https://iactu.infodownload/guardian_en.php</loc>
+    <loc>https://iactu.info/download/guardian_en.php</loc>
     <lastmod>2026-11-26</lastmod>
   </url>
 

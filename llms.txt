@@ -1,0 +1,21 @@
+# iActu
+
+> iActu est une revue de presse en français consacrée à la technologie, à Apple, aux jeux, aux sciences et à l'actualité. Le site propose aussi un programme TV et des logiciels à télécharger.
+
+Les pages ci-dessous correspondent à celles du sitemap d'iActu. Les actualités renvoient vers leurs sources et leur contenu évolue au fil des mises à jour.
+
+## Accueil et rubriques
+
+- [Accueil](https://iactu.info/): page d'accueil d'iActu.
+- [Technologie](https://iactu.info/Page_technologie.php): revue de presse technologique.
+- [Apple](https://iactu.info/Page_Apple.php): actualités Apple.
+- [Jeux](https://iactu.info/Page_jeux.php): actualités des jeux vidéo.
+- [Sciences](https://iactu.info/Page_sciences.php): actualités scientifiques.
+- [Actualités](https://iactu.info/Page_actualit%C3%A9s.php): revue de presse généraliste.
+- [Programme TV](https://iactu.info/Page_tv.php): programmes des chaînes de télévision.
+
+## Téléchargements
+
+- [Téléchargements](https://iactu.info/download/): choix de la langue pour les logiciels.
+- [Guardian en français](https://iactu.info/download/guardian_fr.php): présentation et téléchargement de Guardian.
+- [Guardian in English](https://iactu.info/download/guardian_en.php): Guardian presentation and download.
