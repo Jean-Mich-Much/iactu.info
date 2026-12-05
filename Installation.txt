@@ -86,7 +86,7 @@ apt autoclean -y
 
 python3 -m venv /opt/pyenv
 source /opt/pyenv/bin/activate
-pip install aiohttp aiodns dnspython requests-cache six pillow-heif
+pip install aiohttp aiodns beautifulsoup4 curl_cffi dnspython requests-cache six pillow-heif wreq
 
 
 ────────────────────────────────────────
