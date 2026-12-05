@@ -19,7 +19,7 @@
 07,17,27,37,47,57 * * * * cd /_ && php /_/maj_fusion.php > /dev/null 2>&1
 
 # Mise à jour du flux Rss Cowcotland
-48 * * * * cd /_/Fondation/py && /opt/pyenv/bin/python3 cowcotland.py > /dev/null 2>&1
+48 * * * * cd /_/Fondation/py && (/opt/pyenv/bin/python3 -c "import wreq" 2>/dev/null || (python3 -m venv --upgrade /opt/pyenv && /opt/pyenv/bin/pip install --quiet wreq)) && /opt/pyenv/bin/python3 cowcotland.py > /var/log/cowcotland.log 2>&1
 
 # Mise à jour du flux TV et des pages
 49 */3 * * * cd /_/Fondation/py && python3 tv.py > /dev/null 2>&1
