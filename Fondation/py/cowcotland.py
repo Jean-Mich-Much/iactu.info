@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Copie brute du flux RSS de CowcotLand.
+"""Copie du flux RSS de CowcotLand en UTF-8 (via wreq).
 
 Usage : cd /_/Fondation/py && python3 cowcotland.py
 """
@@ -31,6 +31,12 @@ def fetch() -> bytes:
         raise RuntimeError(f"HTTP {code} ({len(data)} octets)")
     if b"<rss" not in data[:2048] and b"<?xml" not in data[:100]:
         raise RuntimeError("Réponse reçue mais ce n'est pas du XML (page Cloudflare ?)")
+    declaration = b'<?xml version="1.0" encoding="ISO-8859-1"?>'
+    if data.startswith(declaration):
+        data = data.replace(declaration, b'<?xml version="1.0" encoding="UTF-8"?>', 1)
+        data = data.decode("cp1252").encode("utf-8")
+    else:
+        data.decode("utf-8")
     return data
 
 
