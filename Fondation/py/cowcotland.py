@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Copie brute du flux RSS de CowcotLand (contourne Cloudflare via wreq).
+"""Copie brute du flux RSS de CowcotLand.
 
 Usage : cd /_/Fondation/py && python3 cowcotland.py
 """
