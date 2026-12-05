@@ -11,5 +11,8 @@
 # Rotation des logs (premier lundi du mois à 5:58)
 58 5 1-7 * 1 /usr/sbin/logrotate /etc/logrotate.conf >/dev/null 2>&1
 
+# Mise à jour du flux Rss Cowcotland
+48 * * * * cd /_/Fondation/py && (/opt/pyenv/bin/python3 -c "import wreq" 2>/dev/null || (python3 -m venv --upgrade /opt/pyenv && /opt/pyenv/bin/pip install --quiet wreq)) && /opt/pyenv/bin/python3 cowcotland.py > /var/log/cowcotland.log 2>&1
+
 # Redémarrage complet (premier samedi du mois à 02:59)
 59 2 1-7 * 6 systemctl stop php8.3-fpm && sleep 5 && systemctl stop caddy && sync && sleep 5 && shutdown -r now
